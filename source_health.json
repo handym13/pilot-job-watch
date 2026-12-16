@@ -1,100 +1,100 @@
 {
  "https://ameriflight.com/careers/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "Ameriflight"
  },
  "https://bizjetjobs.com/jobs": {
-  "checks": 1449,
+  "checks": 1450,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "BizJetJobs board"
  },
  "https://bizjetjobs.com/low-time-pilots": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 907,
   "last_hit": "2026-09-07",
   "name": "BizJetJobs low time"
  },
  "https://careers.alaskaair.com/company/horizon-air/job-category/pilots/jobs/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "Horizon Air"
  },
  "https://flighthired.com/job/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 101,
   "hits": 0,
   "last_hit": null,
   "name": "FlightHired"
  },
  "https://www.airlinepilotforums.com/part-91-low-time/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
-  "hits": 15961,
-  "last_hit": "2026-12-15",
+  "hits": 15972,
+  "last_hit": "2026-12-16",
   "name": "APC Part 91 and Low Time"
  },
  "https://www.allaviationjob.com/jobs": {
-  "checks": 1449,
+  "checks": 1450,
   "errors": 0,
-  "hits": 3175,
-  "last_hit": "2026-12-15",
+  "hits": 3177,
+  "last_hit": "2026-12-16",
   "name": "All Aviation Jobs"
  },
  "https://www.flygrant.com/careers": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "Grant Aviation"
  },
  "https://www.flyravn.com/careers/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "Ravn Alaska"
  },
  "https://www.glassdoor.com/Jobs/Southern-Airways-Express-Jobs-E1907708.htm": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 1,
   "hits": 40,
   "last_hit": "2026-07-29",
   "name": "Southern / Mokulele"
  },
  "https://www.kamakaair.com/careers": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "Kamaka Air"
  },
  "https://www.kenmoreair.com/careers/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 0,
   "last_hit": null,
   "name": "Kenmore Air"
  },
  "https://www.lowtimepilot.com/": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 0,
   "hits": 3332,
   "last_hit": "2026-12-15",
   "name": "Low Time Pilot"
  },
  "https://www.roadto1500.com/p/community-database": {
-  "checks": 1451,
+  "checks": 1452,
   "errors": 6,
-  "hits": 1445,
-  "last_hit": "2026-12-15",
+  "hits": 1446,
+  "last_hit": "2026-12-16",
   "name": "Road to 1500 database"
  }
 }
